@@ -1,2 +1,2 @@
-# ECE_2140_Intro.to.Digital.Systems_Final_Project
-Built a digital sequence generator and detector using combinational and sequential logic. Tested and verified output timing with a waveform generator and hardware analysis tools.
+# ECE 2140 - Intro to Digital Systems: Final Project
+Designed and implemented a sequence generator and detector using digital logic principles. Created state diagrams, state tables, and circuit schematics to generate binary sequences (1100 and 1010) and detect completed cycles. Verified circuit timing and functionality using a waveform generator and hardware testing tools.
